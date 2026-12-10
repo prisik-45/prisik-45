@@ -4,11 +4,15 @@
 
 [![Animated typing headline](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=GenAI+Engineer+%7C+LLM+Fine-Tuning+%7C+RAG;Building+LLM+Applications+and+AI+Automation+Backends;Curate+Data.+Fine-Tune+Models.+Build+AI+Systems.)](https://git.io/typing-svg)
 
-[![GitHub](https://img.shields.io/badge/GitHub-prisik--45-181717?style=for-the-badge&logo=github)](https://github.com/prisik-45)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prince-sikotra/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princesikotra.05@gmail.com)
+<div align="center">
+
+<a href="https://github.com/prisik-45"><img src="https://img.shields.io/badge/GitHub-prisik--45-30363d?style=for-the-badge&logo=github" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/prince-sikotra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+<a href="mailto:princesikotra.05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 **GenAI Engineer | LLM Fine-Tuning (LoRA) • RAG • AI Agents • Backend Engineering**
+
+</div>
 
 ---
 
@@ -144,14 +148,18 @@ An LLM application that turns PDF documents into automatically generated quizzes
 
 ## 📊 GitHub Analytics
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=prisik-45&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)](https://github.com/prisik-45)
-[![Most used programming languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prisik-45&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/prisik-45)
+<div align="center">
 
-[![GitHub contribution streak](https://streak-stats.demolab.com?user=prisik-45&theme=tokyonight&hide_border=true)](https://github.com/prisik-45)
+<a href="https://github.com/prisik-45"><img src="https://github-readme-stats.vercel.app/api?username=prisik-45&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" height="165"></a>
+<a href="https://github.com/prisik-45"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prisik-45&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" height="165"></a>
 
-[![GitHub contribution calendar](https://ghchart.rshah.org/00D9FF/prisik-45)](https://github.com/prisik-45)
+<a href="https://github.com/prisik-45"><img src="https://streak-stats.demolab.com?user=prisik-45&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"></a>
+
+<a href="https://github.com/prisik-45"><img src="https://ghchart.rshah.org/00D9FF/prisik-45" alt="GitHub contribution calendar"></a>
 
 **⚡ Code • Build • Iterate • Repeat**
+
+</div>
 
 ---
 
@@ -165,14 +173,18 @@ Good AI engineering starts with the data and the problem, then moves through mod
 
 ## 🌐 Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/prisik-45)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prince-sikotra/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princesikotra.05@gmail.com)
+<div align="center">
+
+<a href="https://github.com/prisik-45"><img src="https://img.shields.io/badge/GitHub-Follow_My_Work-30363d?style=for-the-badge&logo=github" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/prince-sikotra/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+<a href="mailto:princesikotra.05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 ### 💼 Open to Work
 
 **AI Engineer · GenAI Engineer · LLM Engineer · ML Engineer**
 
-![Decorative animated footer](https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer)
-
 **🚀 Building AI systems from data to deployment-ready backends.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="Decorative animated footer" width="100%">
+
+</div>
